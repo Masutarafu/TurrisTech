@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TurrisTech — Build What Matters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./CSS/styles.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-logo">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Geometric rook -->
+        <rect x="7" y="4" width="4" height="5" fill="#c9a84c"/>
+        <rect x="14" y="4" width="4" height="5" fill="#c9a84c"/>
+        <rect x="21" y="4" width="4" height="5" fill="#c9a84c"/>
+        <rect x="7" y="9" width="18" height="3" fill="#c9a84c"/>
+        <rect x="9" y="12" width="14" height="14" fill="#c9a84c"/>
+        <rect x="6" y="26" width="20" height="3" fill="#c9a84c"/>
+      </svg>
+      <span>TurrisTech</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#process">Process</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Get in Touch</a>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-grid-lines"></div>
+    <div class="hero-glow"></div>
+
+    <p class="hero-label">Lagos · Global · Digital</p>
+    <h1 class="hero-title">
+      We build tools<br />
+      that <em>move</em> the world<br />
+      forward.
+    </h1>
+    <p class="hero-sub">
+      TurrisTech partners with operators, founders, and businesses to design and engineer software that solves real problems — with precision, clarity, and intent.
+    </p>
+    <div class="hero-actions">
+      <a href="#work" class="btn-primary">See Our Work</a>
+      <a href="#contact" class="btn-ghost">
+        Start a Project
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      Scroll
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span class="marquee-item">Mobile Applications</span>
+      <span class="marquee-item marquee-dot">◆</span>
+      <span class="marquee-item">Web Development</span>
+      <span class="marquee-item marquee-dot">◆</span>
+      <span class="marquee-item">Business Tools</span>
+      <span class="marquee-item marquee-dot">◆</span>
+      <span class="marquee-item">Digital Products</span>
+      <span class="marquee-item marquee-dot">◆</span>
+      <span class="marquee-item">Operational Software</span>
+      <span class="marquee-item marquee-dot">◆</span>
+      <span class="marquee-item">Flutter & Dart</span>
+      <span class="marquee-item marquee-dot">◆</span>
+      <span class="marquee-item">Full-Stack Web</span>
+      <span class="marquee-item marquee-dot">◆</span>
+      <!-- duplicate for seamless loop -->
+      <span class="marquee-item">Mobile Applications</span>
+      <span class="marquee-item marquee-dot">◆</span>
+      <span class="marquee-item">Web Development</span>
+      <span class="marquee-item marquee-dot">◆</span>
+      <span class="marquee-item">Business Tools</span>
+      <span class="marquee-item marquee-dot">◆</span>
+      <span class="marquee-item">Digital Products</span>
+      <span class="marquee-item marquee-dot">◆</span>
+      <span class="marquee-item">Operational Software</span>
+      <span class="marquee-item marquee-dot">◆</span>
+      <span class="marquee-item">Flutter & Dart</span>
+      <span class="marquee-item marquee-dot">◆</span>
+      <span class="marquee-item">Full-Stack Web</span>
+      <span class="marquee-item marquee-dot">◆</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-visual reveal">
+      <div class="about-card about-card-main">
+        <div class="rook-large">
+          <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="40" y="22" width="22" height="28" fill="#c9a84c"/>
+            <rect x="79" y="22" width="22" height="28" fill="#c9a84c"/>
+            <rect x="118" y="22" width="22" height="28" fill="#c9a84c"/>
+            <rect x="40" y="50" width="100" height="16" fill="#c9a84c"/>
+            <rect x="50" y="66" width="80" height="78" fill="#c9a84c"/>
+            <rect x="35" y="144" width="110" height="14" fill="#c9a84c"/>
+          </svg>
+        </div>
+      </div>
+      <div class="about-card about-card-stat">
+        <div class="stat-num">∞</div>
+        <div class="stat-label">Problems to Solve</div>
+      </div>
+      <div class="about-corner-accent"></div>
+    </div>
+
+    <div class="about-text">
+      <p class="section-label reveal">About TurrisTech</p>
+      <h2 class="section-title reveal reveal-delay-1">
+        A tower stands because it was built right.
+      </h2>
+      <div class="divider reveal reveal-delay-2"></div>
+      <p class="reveal reveal-delay-2">
+        <strong>TurrisTech</strong> is a technology company built on a simple belief: software should solve the problem in front of you, not the abstract one in a pitch deck.
+      </p>
+      <p class="reveal reveal-delay-3">
+        We work across mobile and web, building tools for businesses and individuals who need things that actually work — from lightweight operational apps for local operators to full digital products shipped globally.
+      </p>
+      <div class="about-pillars reveal reveal-delay-4">
+        <div class="pillar">
+          <div class="pillar-title">Mobile</div>
+          <div class="pillar-body">Flutter & Dart</div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-title">Web</div>
+          <div class="pillar-body">HTML · CSS · JS</div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-title">Products</div>
+          <div class="pillar-body">SaaS & Tools</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="services-header">
+      <div>
+        <p class="section-label reveal">What We Do</p>
+        <h2 class="section-title reveal reveal-delay-1">Services built for real outcomes.</h2>
+      </div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-num">01</div>
+        <div class="service-name">Mobile Development</div>
+        <p class="service-desc">
+          Cross-platform mobile apps built in Flutter and Dart. Fast, native-quality, and deployable to both iOS and Android from a single codebase.
+        </p>
+        <div class="service-tags">
+          <span class="tag">Flutter</span>
+          <span class="tag">Dart</span>
+          <span class="tag">iOS</span>
+          <span class="tag">Android</span>
+        </div>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-num">02</div>
+        <div class="service-name">Web Development</div>
+        <p class="service-desc">
+          Clean, performant websites and web applications — from landing pages and portfolios to custom business tools with full interactivity.
+        </p>
+        <div class="service-tags">
+          <span class="tag">HTML/CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Responsive</span>
+        </div>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-num">03</div>
+        <div class="service-name">Business Tools</div>
+        <p class="service-desc">
+          Lightweight operational software for businesses running on informal systems. Purpose-built tools that reduce friction and create order.
+        </p>
+        <div class="service-tags">
+          <span class="tag">Ops Tools</span>
+          <span class="tag">WhatsApp-friendly</span>
+          <span class="tag">Mobile-first</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="work-header">
+      <div>
+        <p class="section-label reveal">Selected Work</p>
+        <h2 class="section-title reveal reveal-delay-1">Projects we're proud of.</h2>
+      </div>
+    </div>
+    <div class="work-grid">
+      <div class="project-card featured reveal">
+        <div>
+          <div class="project-tag">Mobile · Game · Flutter</div>
+          <h3 class="project-name">Lagos Monopoly</h3>
+          <p class="project-desc">
+            A fully custom Monopoly clone reimagined for Lagos — featuring iconic city landmarks, districts, and Naira as in-game currency. Built in Flutter with a Flame-powered animated board, real turn logic, and smooth token movement. A portfolio piece that demonstrates both technical range and local creative vision.
+          </p>
+          <div class="project-meta">
+            <span>Flutter</span>
+            <span>Flame Engine</span>
+            <span>Riverpod</span>
+            <span>Mobile + Web</span>
+          </div>
+          <a href="#" class="project-link">
+            View Project
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M2 7h10M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            </svg>
+          </a>
+        </div>
+        <div class="project-visual">
+          <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+            <rect x="20" y="10" width="80" height="80" rx="4" stroke="#c9a84c" stroke-width="1"/>
+            <line x1="20" y1="37" x2="100" y2="37" stroke="#c9a84c" stroke-width="0.5"/>
+            <line x1="20" y1="63" x2="100" y2="63" stroke="#c9a84c" stroke-width="0.5"/>
+            <line x1="47" y1="10" x2="47" y2="90" stroke="#c9a84c" stroke-width="0.5"/>
+            <line x1="73" y1="10" x2="73" y2="90" stroke="#c9a84c" stroke-width="0.5"/>
+            <rect x="32" y="95" width="56" height="14" rx="2" fill="#c9a84c" fill-opacity="0.15" stroke="#c9a84c" stroke-width="0.5"/>
+            <circle cx="60" cy="50" r="12" stroke="#c9a84c" stroke-width="0.8"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-tag">Web · Portfolio</div>
+        <h3 class="project-name">Personal Portfolio</h3>
+        <p class="project-desc">
+          A dark-mode personal website featuring animated splash screen, project lightbox, ambient cursor glow, and adaptive mobile navigation. Pure HTML, CSS, and JavaScript.
+        </p>
+        <div class="project-meta">
+          <span>HTML/CSS/JS</span>
+          <span>Dark Mode</span>
+          <span>Animated</span>
+        </div>
+        <a href="#" class="project-link">
+          View Project
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2 7h10M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-tag">Coming Soon · SaaS</div>
+        <h3 class="project-name">Operator Tools</h3>
+        <p class="project-desc">
+          Lightweight business management tools for Lagos SME operators — designed for the laundry owner, the food vendor, the shortlet manager who runs everything on WhatsApp.
+        </p>
+        <div class="project-meta">
+          <span>Flutter</span>
+          <span>Mobile-first</span>
+          <span>In Development</span>
+        </div>
+        <a href="#contact" class="project-link">
+          Enquire
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2 7h10M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <p class="section-label reveal">How We Work</p>
+    <h2 class="section-title reveal reveal-delay-1">Four steps. No noise.</h2>
+    <div class="process-grid">
+      <div class="process-step reveal">
+        <div class="step-num">01</div>
+        <div class="step-name">Understand</div>
+        <p class="step-desc">We begin by listening. Not to what you want built — to the problem you actually have. The gap between the two is where most projects fail.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-1">
+        <div class="step-num">02</div>
+        <div class="step-name">Define</div>
+        <p class="step-desc">We establish scope, stack, and success criteria before a single line of code is written. Clarity upfront saves confusion downstream.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-2">
+        <div class="step-num">03</div>
+        <div class="step-name">Build</div>
+        <p class="step-desc">Deliberate, iterative development. We build in layers — functional first, refined second — with visibility at every stage.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-3">
+        <div class="step-num">04</div>
+        <div class="step-name">Deliver</div>
+        <p class="step-desc">We ship clean, documented work you can own, maintain, and build on. The handoff is not the end of the relationship.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div>
+      <p class="section-label reveal">Get in Touch</p>
+      <h2 class="contact-title reveal reveal-delay-1">
+        Let's build<br /><em>something</em><br />that lasts.
+      </h2>
+      <p class="contact-sub reveal reveal-delay-2">
+        Whether you have a clear brief or just an idea on a napkin — we're interested. Tell us about your problem first; we'll figure out the solution together.
+      </p>
+      <div class="contact-details reveal reveal-delay-3">
+        <div class="contact-item">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M8 1.5A5 5 0 1 1 8 11.5 5 5 0 0 1 8 1.5zM8 7V4.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M1.5 14.5c0-2.5 3-4 6.5-4s6.5 1.5 6.5 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+          Lagos, Nigeria
+        </div>
+        <div class="contact-item">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <rect x="1.5" y="3.5" width="13" height="9" rx="1" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M1.5 5l6.5 4.5L14.5 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+          hello@turristech.co
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form reveal reveal-delay-2">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Name</label>
+          <input type="text" class="form-input" placeholder="Your name" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-input" placeholder="your@email.com" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Subject</label>
+        <input type="text" class="form-input" placeholder="What's this about?" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">Message</label>
+        <textarea class="form-textarea" placeholder="Tell us about your project or problem…"></textarea>
+      </div>
+      <button class="form-submit" onclick="handleSubmit(event)">Send Message</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">
+      <svg viewBox="0 0 32 32" fill="none" width="24" height="24">
+        <rect x="7" y="4" width="4" height="5" fill="#c9a84c"/>
+        <rect x="14" y="4" width="4" height="5" fill="#c9a84c"/>
+        <rect x="21" y="4" width="4" height="5" fill="#c9a84c"/>
+        <rect x="7" y="9" width="18" height="3" fill="#c9a84c"/>
+        <rect x="9" y="12" width="14" height="14" fill="#c9a84c"/>
+        <rect x="6" y="26" width="20" height="3" fill="#c9a84c"/>
+      </svg>
+      TurrisTech
+    </div>
+    <ul class="footer-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <p class="footer-copy">© 2026 TurrisTech. All rights reserved.</p>
+  </footer>
+
+  <script src="./JS/main.js">
+    
+  </script>
+</body>
+</html>
